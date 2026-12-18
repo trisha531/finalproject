@@ -17,6 +17,7 @@ Technical details about blocks: The conditions.csv file is used for the trials, 
 Installation: The experiment uses PsychoPy 2026.2.3 and Python 3.11.
 Link to repository for downloading: https://github.com/trisha531/finalproject/tree/main
 Install PsychoPy to open the .py file https://www.psychopy.org/download.html
+
 Procedure to run the experiment: Before running the experiment, the conditions csv file will be referred for the trials to be presented, and must be in the same folder as the finalproject_gonogo.py file.
 Run the .py script in Psychopy Coder To balance both conditions, each block must contain the same number of go and no-go trials Blocks to be named as practice, main_1 or main_2.
 
