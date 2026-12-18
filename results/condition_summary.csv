@@ -1,0 +1,3 @@
+condition,mean_accuracy,sd_accuracy,n_participants
+go,0.95,0.06846531968814575,5
+nogo,0.875,0.15309310892394862,5
